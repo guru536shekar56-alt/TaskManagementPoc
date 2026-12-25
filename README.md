@@ -21,6 +21,6 @@ A full-stack web application built with *Java, Spring Boot, Spring Data JPA, MyS
 * DELETE /tasks/{id} — Delete a task
 
 ## How to Run Locally
-1. Clone the repository: git clone https://github.com
+1. Clone the repository:  https://github.com
 2. Create a MySQL database and update spring.datasource.username and spring.datasource.password in src/main/resources/application.properties.
 3. Run TaskManagementPocApplication.java as a Spring Boot App and open http://localhost:1020 in your browser
